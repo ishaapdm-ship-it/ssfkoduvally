@@ -6,17 +6,20 @@
   <title>SSF Koduvally Division - Students Council 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Manjari:wght@400;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Manjari:wght@400;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
   <style>
     @font-face {
-      font-family: 'CooperBlackCustom';
-      src: local('Cooper Black'), local('CooperStd-Black'), local('Cooper-Black');
-      font-weight: 900;
+      font-family: 'SSFCooper';
+      src: url('CooperBlack.woff2') format('woff2'),
+           url('CooperBlack.ttf') format('truetype'),
+           local('Cooper Black'), local('CooperBlack'), local('Cooper-Black'), local('CooperStd-Black');
+      font-weight: 400;
       font-style: normal;
+      font-display: swap;
     }
     body {
       font-family: 'Poppins', 'Manjari', sans-serif;
@@ -26,8 +29,9 @@
       font-family: 'Manjari', 'Poppins', sans-serif;
     }
     .cooper-ssf {
-      font-family: 'CooperBlackCustom', 'Cooper Black', 'Bowlby One SC', serif;
-      font-weight: 900;
+      font-family: 'SSFCooper', 'Cooper Black', 'Caprasimo', serif;
+      font-weight: 400;
+      font-synthesis: none;
       letter-spacing: 0.04em;
     }
     .badge-gradient {
